@@ -141,7 +141,7 @@ install_hyprland() {
         waybar
         rofi
         dunst
-        kitty
+        ghostty
         swaybg
         swaylock-fancy-git
         swayidle

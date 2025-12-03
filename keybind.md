@@ -8,7 +8,7 @@ Complete keybindings for Harukadots configuration.
 
 | Keybinding | Action |
 |------------|--------|
-| `SUPER + RETURN` | Launch Kitty terminal |
+| `SUPER + RETURN` | Launch Ghostty terminal |
 | `SUPER + D` | Launch Rofi application launcher |
 | `SUPER + G` | Launch Google Chrome |
 | `SUPER + V` | Launch Vesktop (Discord) |
@@ -120,11 +120,15 @@ Complete keybindings for Harukadots configuration.
 
 ---
 
-## 🐱 Kitty Terminal
+## 👻 Ghostty Terminal
 
 | Keybinding | Action |
 |------------|--------|
-| `Ctrl + Shift + t` | New tab with current directory |
+| `Ctrl + Shift + t` | New tab |
+| `Ctrl + Shift + w` | Close tab/window |
+| `Ctrl + Shift + n` | New window |
+| `Ctrl + Shift + c` | Copy to clipboard |
+| `Ctrl + Shift + v` | Paste from clipboard |
 
 ---
 
@@ -139,6 +143,6 @@ Complete keybindings for Harukadots configuration.
 
 ## Configuration Files
 
-- Main config: `.config/hypr/hyprland.conf`
+- Main Hyprland config: `.config/hypr/hyprland.conf`
 - Keybindings: `.config/hypr/keybindings.conf`
-- Kitty config: `.config/kitty/kitty.conf`
+- Ghostty config: `.config/ghostty/config`
