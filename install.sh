@@ -67,10 +67,11 @@ install_gpu_drivers() {
     echo "1) Mesa (Open source - AMD/Intel)"
     echo "2) Mesa-amber (Experimental Mesa)"
     echo "3) NVIDIA Utils"
-    echo "4) Skip GPU driver installation"
+    echo "4) Intel Arc/Xe Graphics (Core Ultra / 11th Gen+)"
+    echo "5) Skip GPU driver installation"
     
     while true; do
-        read -p "Enter your choice (1-4): " gpu_choice
+        read -p "Enter your choice (1-5): " gpu_choice
         case $gpu_choice in
             1)
                 print_status "Installing Mesa drivers..."
@@ -88,11 +89,16 @@ install_gpu_drivers() {
                 break
                 ;;
             4)
+                print_status "Installing Intel Arc/Xe drivers..."
+                yay -S --noconfirm mesa vulkan-intel intel-media-driver
+                break
+                ;;
+            5)
                 print_status "Skipping GPU driver installation..."
                 break
                 ;;
             *)
-                print_error "Invalid choice. Please select 1, 2, 3, or 4"
+                print_error "Invalid choice. Please select 1-5"
                 ;;
         esac
     done
