@@ -1,6 +1,6 @@
 # Keybindings Reference
 
-Complete keybindings for Harukadots configuration.
+Complete keybindings for icy configuration.
 
 ---
 

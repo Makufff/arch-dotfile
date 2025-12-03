@@ -189,7 +189,7 @@ install_vim_scripts() {
     # Get the directory where the script is located
     SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
     
-    # Copy vim-scripts from the Harukadots directory
+    # Copy vim-scripts from the icy directory
     if [ -d "$SCRIPT_DIR/vim-scripts" ]; then
         cp -r "$SCRIPT_DIR/vim-scripts" ~/vim-scripts
     else
@@ -214,18 +214,18 @@ install_vim_scripts() {
 
 # Function to install dotfiles
 install_dotfiles() {
-    print_status "Installing Harukadots..."
+    print_status "Installing icy..."
     if [ -d ~/.config ]; then
         print_status "Backing up existing .config directory..."
         mv ~/.config ~/.config.bak.$(date +%Y%m%d-%H%M%S)
     fi
     
     mkdir -p ~/.config
-    cd Harukadots
+    cd icy
     cp -r .config/* ~/.config/
     cd ..
-    rm -rf Harukadots
-    print_success "Harukadots installed successfully"
+    rm -rf icy
+    print_success "icy installed successfully"
 }
 
 # Function to setup SDDM
@@ -241,13 +241,13 @@ main() {
     clear
     echo -e "${GREEN}"
     echo "╔═══════════════════════════════════════╗"
-    echo "║        Harukadots Installer          ║"
+    echo "║            icy Installer             ║"
     echo "╚═══════════════════════════════════════╝"
     echo -e "${NC}"
     
     check_root
     
-    print_status "Starting Harukadots installation..."
+    print_status "Starting icy installation..."
     
     install_yay
     install_gpu_drivers
