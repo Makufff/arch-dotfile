@@ -31,7 +31,7 @@ Complete keybindings for Harukadots configuration.
 
 ### Focus Movement (Vim-style)
 
-| Keybinding | Action |
+| Keybinding | Action |ใ
 |------------|--------|
 | `SUPER + h` | Move focus left |
 | `SUPER + j` | Move focus down |
@@ -116,7 +116,7 @@ Complete keybindings for Harukadots configuration.
 
 | Keybinding | Action |
 |------------|--------|
-| `WIN + SPACE` | Switch keyboard layout (US ↔ Thai) |
+| `Caps Lock` | Switch keyboard layout (US ↔ Thai) |
 
 ---
 
