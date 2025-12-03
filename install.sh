@@ -247,21 +247,28 @@ main() {
     clear
     echo -e "${GREEN}"
     echo "╔═══════════════════════════════════════╗"
-    echo "║            icy Installer             ║"
+    echo "║            icy Installer              ║"
     echo "╚═══════════════════════════════════════╝"
     echo -e "${NC}"
     
     check_root
     
     print_status "Starting icy installation..."
-    
+    print_status "install yay"
     install_yay
+    print_status "install gpu"
     install_gpu_drivers
+    print_status "install grub theme"
     install_grub_theme
+    print_status "install hyprland"
     install_hyprland
+    print_status "install additional_software"
     install_additional_software
+    print_status "install vim_script"
     install_vim_scripts
+    print_status "install dotfile"
     install_dotfiles
+    print_status "install sddm"
     setup_sddm
     
     print_success "Installation completed successfully!"
